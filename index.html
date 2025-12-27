@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>System Alert</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  background:black;
+  color:red;
+  font-family:Arial, sans-serif;
+  text-align:center;
+  padding-top:70px;
+}
+.box {
+  border:2px solid red;
+  margin:20px;
+  padding:20px;
+}
+.blink {
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  0% {opacity:1;}
+  50% {opacity:0;}
+  100% {opacity:1;}
+}
+.progress {
+  width:80%;
+  height:20px;
+  border:1px solid red;
+  margin:20px auto;
+}
+.bar {
+  height:100%;
+  width:0%;
+  background:red;
+  animation: load 6s infinite;
+}
+@keyframes load {
+  0% {width:0%;}
+  100% {width:100%;}
+}
+</style>
+</head>
+<body>
+
+<h1 class="blink">DISPOSITIVO INVADIDO</h1>
+
+<div class="box">
+<p><strong>transferencia de dados ativa</strong></p>
+<p>copiando fotos videos e contatos</p>
+<p>acesso remoto estabelecido</p>
+<p>ip rastreado</p>
+</div>
+
+<div class="progress">
+  <div class="bar"></div>
+</div>
+
+<p class="blink">nao desligue o aparelho</p>
+
+<script>
+setTimeout(() => {
+  alert("relaxa e zoeira 😂");
+}, 10000);
+</script>
+
+</body>
+</html>
